@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+*.gradle
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# Android Studio
+.idea/
+*.iml
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Kotlin
+*.kotlin_module
+
+# Local properties
+local.properties
+
+# Environment
+.env
+.env.local
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
